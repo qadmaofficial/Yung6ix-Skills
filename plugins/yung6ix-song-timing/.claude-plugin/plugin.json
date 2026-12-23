@@ -1,0 +1,7 @@
+{
+  "name": "yung6ix-song-timing",
+  "version": "1.0.0",
+  "description": "Exact song length, lyric timing, tempo and beats, measured on your own computer",
+  "author": { "name": "Yung6ix" },
+  "license": "MIT"
+}
