@@ -1,0 +1,8 @@
+{
+  "name": "yung6ix-skills",
+  "owner": { "name": "Yung6ix" },
+  "metadata": { "description": "Claude skills by Yung6ix" },
+  "plugins": [
+    { "name": "yung6ix-song-timing", "source": "./plugins/yung6ix-song-timing", "description": "Exact song length, lyric timing, tempo and beats, measured on your own computer" }
+  ]
+}
